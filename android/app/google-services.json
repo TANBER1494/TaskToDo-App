@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "756748390116",
+    "project_id": "tasktodoapp-3c012",
+    "storage_bucket": "tasktodoapp-3c012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756748390116:android:038286aa0187ed6533a6f1",
+        "android_client_info": {
+          "package_name": "com.example.task_todo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDruzfZm7_tMktZzGDqMkU_OcR1QZ_aSWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
